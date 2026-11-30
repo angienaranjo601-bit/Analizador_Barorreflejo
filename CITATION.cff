@@ -6,7 +6,7 @@ version: "1.0"
 date-released: "2026-11-30"
 license: MIT
 repository-code: "https://github.com/angienaranjo601-bit/Analizador_Barorreflejo"
-# doi: "10.5281/zenodo.XXXXXXX"   # ← descomentar y completar cuando Zenodo asigne el DOI
+doi: "10.5281/zenodo.24700805"
 authors:
   - family-names: "Naranjo-Garcia"
     given-names: "Angie Sidney"

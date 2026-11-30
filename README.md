@@ -1,6 +1,6 @@
 # Analizador Barorreflejo
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24700805.svg)](https://doi.org/10.5281/zenodo.24700805)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 **Regresión amplitud de pulso → intervalo RR normalizada por la mediana, por fase respiratoria y con desplazamientos de latido.**
@@ -60,7 +60,7 @@ El identificador del sujeto se toma del nombre del archivo (lo que precede a `_P
 
 ## Cómo citar
 
-> Naranjo-Garcia, A. S., & Conde-Cotes, C. A. (2026). *Analizador Barorreflejo: regresión amplitud de pulso–RR normalizada por la mediana* (Versión 1.0) [Software]. Universidad Industrial de Santander. https://doi.org/10.5281/zenodo.XXXXXXX
+> Naranjo-Garcia, A. S., & Conde-Cotes, C. A. (2026). *Analizador Barorreflejo: regresión amplitud de pulso–RR normalizada por la mediana* (Versión 1.0) [Software]. Universidad Industrial de Santander. https://doi.org/10.5281/zenodo.24700805
 
 ```bibtex
 @software{naranjo_garcia_2026_analizador_barorreflejo,
@@ -69,8 +69,8 @@ El identificador del sujeto se toma del nombre del archivo (lo que precede a `_P
   year      = {2026},
   version   = {1.0},
   publisher = {Zenodo},
-  doi       = {10.5281/zenodo.XXXXXXX},
-  url       = {https://doi.org/10.5281/zenodo.XXXXXXX}
+  doi       = {10.5281/zenodo.24700805},
+  url       = {https://doi.org/10.5281/zenodo.24700805}
 }
 ```
 
@@ -84,7 +84,8 @@ Grupo de Investigación en Neurociencias y Comportamiento UIS–UPB, Bucaramanga
 ## Software relacionado
 
 - **EVOCADO INTEGRAL** — genera las tablas de latidos y ondas de pulso que usa este analizador. https://doi.org/10.5281/zenodo.24699957
-- **Latencias en respiraciones aisladas** y **RespiRA**, de la misma tesis.
+- **Latencias en respiraciones aisladas** — https://doi.org/10.5281/zenodo.24700788
+- **RespiRA** — https://doi.org/10.5281/zenodo.23535479
 
 ## Licencia
 
