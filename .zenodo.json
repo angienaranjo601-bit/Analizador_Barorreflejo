@@ -1,0 +1,50 @@
+{
+  "title": "Analizador Barorreflejo: regresión amplitud de pulso–RR normalizada por la mediana",
+  "version": "1.0",
+  "upload_type": "software",
+  "description": "<p>El <strong>Analizador Barorreflejo</strong> es una aplicación web de código abierto, en un único archivo HTML que funciona sin conexión, para cuantificar el acople latido a latido entre la amplitud de la onda de pulso y el intervalo RR como índice de la respuesta barorrefleja.</p><p>Cada par se normaliza respecto de la mediana (T = (Amp − mediana Amp) / mediana Amp; U = (RR − mediana RR) / mediana RR), con la mediana del registro completo o de cada hoja, y se ajusta una regresión lineal por mínimos cuadrados en la respiración completa, la inspiración y la espiración, con desplazamientos de 0 a 5 latidos (n+0 … n+5). Se informan la pendiente, el intercepto, r, R², los errores estándar, los IC 95 %, la prueba t bilateral, F y la distribución de los puntos en cuatro cuadrantes. La interfaz presenta una matriz de pendientes por fase y desplazamiento con el diagrama de dispersión de cada celda.</p><p>Incluye un modo para registros de monitoreo ambulatorio de presión arterial (MAPA), en el que las presiones sistólica, diastólica, media y de pulso se relacionan con la frecuencia cardíaca o el RR. Exporta un libro de Excel con resumen, regresiones por fase, variabilidad de la pendiente entre respiraciones de un mismo registro, normalización por el máximo global y gráficas.</p><p>Desarrollado en el marco de la tesis doctoral <em>Sincronización y Acoplamiento Cardiovascular-Respiratorio: Análisis Multimodal de la Regulación Autonómica</em> (Doctorado en Ciencias Biomédicas, Universidad Industrial de Santander), Grupo de Investigación en Neurociencias y Comportamiento UIS-UPB.</p><p><em>English:</em> single-file offline web application quantifying beat-to-beat pulse-amplitude → RR coupling (median-normalised OLS regression by respiratory phase at beat lags 0–5, with quadrant analysis), including an ambulatory blood-pressure mode and Excel export. The interface is in Spanish.</p>",
+  "creators": [
+    {
+      "name": "Naranjo-Garcia, Angie Sidney",
+      "affiliation": "Universidad Industrial de Santander, Colombia",
+      "orcid": "0000-0002-1737-2148"
+    },
+    {
+      "name": "Conde-Cotes, Carlos Arturo",
+      "affiliation": "Universidad Industrial de Santander, Colombia",
+      "orcid": "0000-0002-1024-8953"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Grupo de Investigación en Neurociencias y Comportamiento UIS-UPB",
+      "type": "ResearchGroup",
+      "affiliation": "Universidad Industrial de Santander"
+    }
+  ],
+  "keywords": [
+    "baroreflex",
+    "baroreflex sensitivity",
+    "pulse amplitude",
+    "RR interval",
+    "cardiorespiratory coupling",
+    "respiration",
+    "photoplethysmography",
+    "ambulatory blood pressure monitoring",
+    "autonomic nervous system",
+    "linear regression",
+    "HTML",
+    "JavaScript"
+  ],
+  "license": "mit",
+  "access_right": "open",
+  "language": "spa",
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24699957",
+      "relation": "isSupplementTo",
+      "scheme": "doi",
+      "resource_type": "software"
+    }
+  ]
+}
